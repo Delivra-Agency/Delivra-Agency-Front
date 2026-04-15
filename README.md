@@ -1,73 +1,67 @@
-# React + TypeScript + Vite
+<h1 align="center">🎨 Delivra Agency — Interface de Usuário Tropical & Responsiva</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  O <strong>Delivra Agency Front-End</strong> é uma interface moderna e intuitiva construída para proporcionar a melhor experiência de compra em um sistema de delivery, com foco em design limpo e agilidade.
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  Este projeto foi desenvolvido por: <br>
+  <strong>Eduarda Aleixo, Gabriel Pereira, Jean Pedro, Júlia Santos, Julio Aguiar, Laís Souza e Wadssa Wacemberg.</strong>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objetivo
 
-## React Compiler
+Desenvolver uma Single Page Application (SPA) que se conecte à API da Delivra Agency, permitindo que o usuário navegue por produtos, filtre opções saudáveis e gerencie seu carrinho de compras em tempo real com uma interface "Clean & Tropical".
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Sobre o Projeto
 
-## Expanding the ESLint configuration
+O Front-end foi projetado para ser leve e visualmente atraente. Utilizando React com Vite para performance máxima, a aplicação gerencia estados complexos de produtos e interage diretamente com o back-end para persistir as escolhas do usuário no carrinho.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- 🌿 **Estética Tropical:** Paleta de cores baseada em tons de verde e laranja para transmitir frescor.
+- 🛒 **Carrinho Dinâmico:** Gerenciamento de itens através da atualização de status no banco de dados.
+- 📱 **Totalmente Responsivo:** Grid adaptável que garante usabilidade em desktops e dispositivos mobile.
+- ⚡ **Filtros em Tempo Real:** Visualização instantânea de produtos saudáveis e promoções (Special Price).
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tecnologias Utilizadas
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,vite,html,css" height="40px" />
+</p>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **React + TypeScript:** Desenvolvimento de componentes robustos e tipados.
+- **Vite:** Ferramenta de build ultra-rápida para o desenvolvimento moderno.
+- **Tailwind CSS:** Estilização utilitária para um layout responsivo e customizado.
+- **Axios:** Cliente HTTP para comunicação assíncrona com a API.
+- **Lucide/SVGs:** Ícones leves e escaláveis para uma melhor interface.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Funcionalidades
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **Navegação Inteligente:** Alternância entre a Home e o Carrinho sem recarregamento de página.
+- **Gestão de Perfil:** Visualização e cadastro rápido de usuários diretamente pela barra de navegação.
+- **Filtro de Saúde:** Destaque visual (emoji 🥗 e bordas verdes) para itens classificados como saudáveis.
+- **Manipulação de Preços:** Função para inverter a ordem dos produtos para visualização de preços especiais.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 💡 Diferenciais Técnicos
+
+- **Interatividade Direta:** O botão "Adicionar 🛒" realiza um `PUT` na API, alterando a disponibilidade do produto para simular a reserva no carrinho.
+- **Fallback de Imagens:** Sistema de tratamento de erro que insere imagens padrão caso o link do produto ou do usuário esteja quebrado.
+- **Tailwind Mapping:** Integração de temas personalizados no `tailwind.config.js` para manter a identidade visual da Delivra.
+- **Clean Code:** Componentização focada em reutilização e facilidade de manutenção.
+
+## 📂 Estrutura de Pastas
+
+```text
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/
+│   │   ├── delivra-logo.png
+│   │   └── hero.png
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── tailwind.config.js
+└── vite.config.ts
